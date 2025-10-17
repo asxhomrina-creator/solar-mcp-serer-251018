@@ -1,0 +1,14 @@
+server:
+  port: 2258
+spring:
+  ai:
+    mcp:
+      server:
+        name: mcp-server
+        version: 1.0.0
+        type: async
+        sse-endpoint: /mcp/sse
+        request-timeout: 180s
+        enabled: true
+      api:
+        key: 1234567890
